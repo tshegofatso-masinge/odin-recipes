@@ -1,10 +1,21 @@
 .recipes {
-    text-align:center;
-    background:aqua;
+    text-align: center;
+    background: aqua;
+    padding: 1rem;
+    border-radius: 8px;
+    max-width: 400px;
+    margin: 1rem auto;
 }
+
 * {
-    font-family:Arial, Helvetica, sans-serif;
+    font-family: Arial, Helvetica, sans-serif;
 }
+
 a {
-    color:aliceblue;
+    color: #1a0dab;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
 }
